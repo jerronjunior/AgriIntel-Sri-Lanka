@@ -280,7 +280,7 @@ export default function ClimatePage() {
               Monthly Drought Risk
             </h2>
             <p className="text-xs text-muted">
-              -month vulnerability model across risk tiers: Very Low · Low · Moderate · High · Critical
+              Annual 12-month vulnerability model across risk tiers: Very Low · Low · Moderate · High · Critical
             </p>
           </div>
           <div className="flex items-center gap-2">
