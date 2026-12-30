@@ -155,7 +155,7 @@ export default function ClimatePage() {
               District Climate Score
             </h2>
             <p className="text-xs text-muted">
-              {district}
+              Synthesized environmental health indices for {district}
             </p>
           </div>
           <DataTag kind="predicted" />
