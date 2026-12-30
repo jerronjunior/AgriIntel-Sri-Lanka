@@ -252,7 +252,7 @@ export default function ClimatePage() {
                 {score?.water_security ?? "Moderate"}
               </span>
               <span className="rounded-full bg-emerald/20 px-2 py-0.5 text-[11px] font-semibold text-emerald border border-emerald/30">
-
+                Stable
               </span>
             </div>
             <div className="mt-3 flex gap-1">
