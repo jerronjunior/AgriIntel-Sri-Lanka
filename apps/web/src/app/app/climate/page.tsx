@@ -155,7 +155,7 @@ export default function ClimatePage() {
               District Climate Score
             </h2>
             <p className="text-xs text-muted">
-              Synthesized environmental health indices for {district}
+              {district}
             </p>
           </div>
           <DataTag kind="predicted" />
@@ -317,8 +317,8 @@ export default function ClimatePage() {
                 <div
                   key={item.month}
                   className={`relative rounded-xl p-3.5 transition-all border ${isCur
-                      ? "border-cyan bg-cyan/10 shadow-[0_0_15px_rgba(34,211,238,0.2)]"
-                      : "border-line/40 bg-panel/40 hover:border-line hover:bg-panel/70"
+                    ? "border-cyan bg-cyan/10 shadow-[0_0_15px_rgba(34,211,238,0.2)]"
+                    : "border-line/40 bg-panel/40 hover:border-line hover:bg-panel/70"
                     }`}
                 >
                   {isCur && (
@@ -365,10 +365,10 @@ export default function ClimatePage() {
             <span className="text-xs text-muted">7-Day Aggregate Risk:</span>
             <span
               className={`rounded-full px-3 py-0.5 text-xs font-bold uppercase tracking-wider border ${flood?.overall_flood_probability === "High"
-                  ? "border-rose/50 bg-rose/20 text-rose"
-                  : flood?.overall_flood_probability === "Medium"
-                    ? "border-amber/50 bg-amber/20 text-amber"
-                    : "border-emerald/50 bg-emerald/20 text-emerald"
+                ? "border-rose/50 bg-rose/20 text-rose"
+                : flood?.overall_flood_probability === "Medium"
+                  ? "border-amber/50 bg-amber/20 text-amber"
+                  : "border-emerald/50 bg-emerald/20 text-emerald"
                 }`}
             >
               {flood?.overall_flood_probability ?? "Low"} Flood Probability
